@@ -329,6 +329,83 @@ a {
   color: var(--ink-dim);
 }
 
+/* ---------- sovereign strip ---------- */
+
+.sov-section {
+  padding: 54px 0 68px;
+  border-top: 1px solid var(--line);
+}
+
+.sov-lead {
+  max-width: 760px;
+  font-size: 14.5px;
+  color: var(--ink-dim);
+  margin-bottom: 26px;
+}
+
+.sov-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.sov-card {
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+
+.sov-card:hover {
+  border-color: var(--seal);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(35, 32, 25, 0.08);
+}
+
+.sov-kicker {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--seal);
+  font-weight: 700;
+}
+
+.sov-card h3 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.sov-card p {
+  font-size: 13.5px;
+  color: var(--ink-dim);
+  flex: 1;
+}
+
+.sov-cta {
+  font-size: 12.5px;
+  letter-spacing: 0.14em;
+  color: var(--seal);
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.sov-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--ink-dim);
+  letter-spacing: 0.08em;
+}
+
+.sov-links a:hover {
+  color: var(--seal);
+}
+
 /* ---------- footer ---------- */
 
 footer {
