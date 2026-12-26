@@ -70,11 +70,11 @@ export default function Home() {
             <span className="count">SOVEREIGN INFRASTRUCTURE</span>
           </div>
           <p className="sov-lead">
-            只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,663 分散软件订阅成本。经过 29 天实测 80 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。
+            只读历史与思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,739 分散软件订阅成本；但是大多数建造者仍卡在工具拼接。经过 30 天实测 83 套在线 MCP/x402 工具，第一步可直接通过两条主权路径立即交付落地。
           </p>
           <div className="sov-grid">
             <a
-              href="https://psyverse.fun/pay?src=china-greats"
+              href="https://psyverse.fun/pay?src=china-greats&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="sov-card"
@@ -84,23 +84,26 @@ export default function Home() {
               <p>
                 18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向个人工业联合体与硅基智能体架构。
               </p>
-              <span className="sov-cta">前往数字自贩机解锁 →</span>
+              <span className="sov-cta">直达自贩机解锁 ?sku=master →</span>
             </a>
             <a
-              href="https://sovereign-ai.psyverse.fun/?src=china-greats"
+              href="https://psyverse.fun/pay?src=china-greats&sku=sovereign-ai#arsenal"
               target="_blank"
               rel="noopener noreferrer"
               className="sov-card"
             >
-              <span className="sov-kicker">生产级套件 · $59 打包（单买 $1,663）</span>
-              <h3>Sovereign AI Hub（79 工具 · 77 源码包）</h3>
+              <span className="sov-kicker">生产级套件 · $59 打包（单买 $1,739 · 省 $1,680）</span>
+              <h3>Sovereign AI Hub（83 工具 · 81 源码包）</h3>
               <p>
-                79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。
+                83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。
               </p>
-              <span className="sov-cta">进入 Sovereign AI Hub →</span>
+              <span className="sov-cta">直达解锁 81 件套 ($59) →</span>
             </a>
           </div>
           <div className="sov-links">
+            <a href="https://sovereign-ai.psyverse.fun/?src=china-greats" target="_blank" rel="noopener noreferrer">
+              浏览 83 款在线 x402 工具 ↗
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=china-greats" target="_blank" rel="noopener noreferrer">
               AI 搞钱实战配方库 ↗
             </a>
@@ -114,8 +117,8 @@ export default function Home() {
       <footer>
         <div className="wrap row">
           <span>中国伟人图鉴 · Greats of China</span>
-          <a href="https://psyverse.fun/pay?src=china-greats" target="_blank" rel="noopener noreferrer">《现实主权》</a>
-          <a href="https://sovereign-ai.psyverse.fun/?src=china-greats" target="_blank" rel="noopener noreferrer">77 AI Kits ($59)</a>
+          <a href="https://psyverse.fun/pay?src=china-greats&sku=master" target="_blank" rel="noopener noreferrer">《现实主权》</a>
+          <a href="https://psyverse.fun/pay?src=china-greats&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer">81 AI Kits ($59)</a>
           <a href="https://ai-for-money.psyverse.fun/?src=china-greats" target="_blank" rel="noopener noreferrer">AI for Money</a>
           <a href="https://psyverse.fun/payment?src=china-greats" target="_blank" rel="noopener noreferrer">统一收款</a>
           <Link href="https://psyverse.fun">Psyverse Portfolio</Link>

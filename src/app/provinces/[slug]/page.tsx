@@ -55,6 +55,9 @@ export default function ProvincePage({ params }: { params: { slug: string } }) {
       <footer>
         <div className="wrap row">
           <Link href="/">← 返回图鉴</Link>
+          <a href="https://psyverse.fun/pay?src=china-greats&sku=master" target="_blank" rel="noopener noreferrer">《现实主权》(¥99/¥199)</a>
+          <a href="https://psyverse.fun/pay?src=china-greats&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer">81 AI Kits ($59)</a>
+          <a href="https://psyverse.fun/payment?src=china-greats" target="_blank" rel="noopener noreferrer">统一收款</a>
           <Link href="https://psyverse.fun">Psyverse Portfolio</Link>
         </div>
       </footer>
